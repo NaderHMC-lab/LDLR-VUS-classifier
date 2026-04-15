@@ -1,0 +1,6 @@
+consequence,n,n_P_LP,n_B_LB,auc
+missense,161,151,10,0.9748344370860927
+synonymous,16,1,15,1.0
+nonsense,14,14,0,
+intronic,14,4,10,1.0
+splice_donor,4,4,0,

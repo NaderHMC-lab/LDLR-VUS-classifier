@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
+
+# Large/generated files (reproducible via pipeline)
+output/annotation_cache.json
+output/model.joblib
+output/pipeline.log
+output/ldlr_variants_annotated.csv
+output/figures.zip
+output/figures/*.pdf
+
+# Manuscript generation (excluded from repo)
+output/manuscript.docx
+output/VUS_classifier_ML_manuscript.docx
+output/feature_45_to_68_table.docx
+src/reporting/build_manuscript.py
+src/reporting/make_figures.py
+src/reporting/make_split_figures.py
+
+# Archive (legacy scripts for traceability, not needed in repo)
+archive/
+
+# Split analysis outputs (supplementary)
+output_split_analysis/

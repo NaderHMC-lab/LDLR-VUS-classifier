@@ -1,0 +1,69 @@
+feature,pretty,mean_abs_shap
+consequence_synonymous,Consequence: synonymous,0.06979607074121856
+has_aa_change,AA change,0.0579047571187672
+consequence_intronic,Consequence: intronic,0.054431742115955334
+consensus_pathogenicity,Consensus pathogenicity,0.048211649726224666
+cadd_phred,CADD Phred,0.04771522196461659
+abs_hydro_change,|Δ hydrophobicity|,0.046672247713338284
+is_indel,Indel,0.032377749733623264
+is_snv,SNV,0.03235744594111515
+variant_class_single_nucleotide_variant,CLNVC: single_nucleotide_variant,0.027593675935797653
+consequence_frameshift,Consequence: frameshift,0.02483918579402467
+transition,Transition,0.02256636053092786
+consequence_missense,Consequence: missense,0.02195484822167286
+consequence_splice_donor,Consequence: splice_donor,0.013853876581156322
+consequence_nonsense,Consequence: nonsense,0.011733107854163274
+consequence_splice_acceptor,Consequence: splice_acceptor,0.010681632494511399
+ref_len,REF length,0.009996722523332882
+len_diff,Length difference,0.009060072695759633
+polyphen2_hdiv_available,PolyPhen-2 HumDiv available,0.008800923370725657
+hydro_change,Δ hydrophobicity,0.007472838830760099
+n_predictors_available,# predictors available,0.006873496809091845
+af_bin_not_measured,AF bin: not_measured,0.00668293563126741
+variant_class_deletion,CLNVC: deletion,0.006067585904931427
+any_af_measured,AF measured,0.00589544037681056
+revel_high_rare,REVEL≥0.7 × rare,0.005759715105446627
+alt_len,ALT length,0.004251314027464859
+sift_inverted,SIFT (inverted),0.003875126394693746
+af_max,Max AF,0.003742939632567551
+sift_score,SIFT score,0.0036734243816873105
+alphamissense_score,AlphaMissense score,0.003065867548250725
+revel_score,REVEL score,0.003018839839291365
+consequence_3_prime_UTR,Consequence: 3_prime_UTR,0.003003549587084407
+revel_score_available,REVEL score available,0.0030026774512631306
+sift_score_available,SIFT score available,0.0029342412159380545
+polyphen2_hdiv,PolyPhen-2 HumDiv,0.0029170917804367587
+cadd_phred_available,CADD Phred available,0.0027061855359835347
+loses_cysteine,Cysteine loss,0.002666909902681334
+af_max_log,Max AF (log),0.0026647294887032556
+mutationtaster_rankscore,MutationTaster rank,0.002543822342135643
+grantham_dist,Grantham distance,0.002294806416779827
+af_tgp_measured,af_tgp measured,0.0021563989496903935
+af_exac_measured,af_exac measured,0.002075397055916207
+origin,Allele origin,0.002061315517673801
+variant_class_duplication,CLNVC: duplication,0.0011575382364094047
+charge_change,Δ charge,0.001005171226072975
+rare_lof,Rare × LoF,0.0009682409417859866
+af_exac,AF ExAC,0.0008469444657582643
+consequence_inframe_deletion,Consequence: inframe_deletion,0.0007961656466299033
+variant_class_microsatellite,CLNVC: microsatellite,0.0007749978782776658
+af_tgp,AF TGP,0.0007028403501692253
+variant_class_indel,CLNVC: indel,0.0006267390522211715
+consequence_non_coding,Consequence: non_coding,0.0005911227850864802
+alphamissense_score_available,AlphaMissense score available,0.0005862530932029662
+af_bin_ultra_rare,AF bin: ultra_rare,0.0004862688029689113
+af_bin_low_freq,AF bin: low_freq,0.0003780097546017694
+af_esp_measured,af_esp measured,0.0003092419027601332
+af_esp,AF ESP,0.00022975249414463534
+af_bin_common,AF bin: common,0.00021069043282499303
+consequence_inframe_insertion,Consequence: inframe_insertion,0.00015504422907110672
+variant_class_insertion,CLNVC: insertion,0.00013204855202689946
+variant_class_inversion,CLNVC: inversion,9.897169327473022e-05
+rare_missense,Rare × missense,9.456443655413404e-05
+consequence_5_prime_UTR,Consequence: 5_prime_UTR,8.200637662888686e-05
+to_proline,→ Proline,6.209394911122942e-05
+af_bin_rare,AF bin: rare,5.6742668367860995e-05
+consequence_other,Consequence: other,4.026128313554075e-05
+consequence_unknown,Consequence: unknown,2.717401953304975e-05
+revel_low_common,REVEL<0.3 × common,1.8183868256007073e-06
+is_splice_variant_vep,Splice variant,0.0
